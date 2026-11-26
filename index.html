@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+      rel="stylesheet"
+    />
+    <script src="index.js" defer></script>
+    <title>Painel do Tempo</title>
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>Painel do Tempo</h1>
+        <p>Análises de previsão de tempo</p>
+      </header>
+
+      <form class="area-formulario" id="area-formulario">
+        <label for="cidade">Digite o nome da cidade: </label>
+        <input
+          type="text"
+          id="cidade"
+          name="cidade"
+          placeholder="Ex: Curitiba"
+          required
+        />
+        <button type="submit">Buscar</button>
+      </form>
+
+      <section
+        class="area-mensagem-de-erro"
+        id="area-mensagem-de-erro"
+      ></section>
+
+      <section class="area-tempo-atual" id="area-tempo-atual" hidden>
+        <h2 id="cidade-estado"></h2>
+        <p id="temperatura"></p>
+        <p id="condicao"></p>
+        <p>Umidade: <span id="umidade"></span></p>
+        <p>Vento: <span id="vento"></span></p>
+      </section>
+
+      <section class="area-proximos-dias" id="area-proximos-dias" hidden>
+        <h2>Próximos dias</h2>
+        <ul id="lista-proximos-dias"></ul>
+      </section>
+    </main>
+  </body>
+</html>
